@@ -186,3 +186,4 @@ Want to explore further? See our guides on .
 - [Web3 Website Template: Compare Top Builders for Your Landing Page](/blog/web3-website-template-comparison)
 - [Web3 Website Hosting: How to Host Your Decentralized Site Without Code](/blog/web3-website-hosting)
 - [How to Build a Web3 Website: A Practical Guide for No-Code Builders](/blog/how-to-build-a-web3-website)
+- [Web3 Website Examples: Showcase of Innovative Web3 Landing Pages](/blog/web3-website-examples)
