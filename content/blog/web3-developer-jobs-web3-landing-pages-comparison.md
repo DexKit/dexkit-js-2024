@@ -179,3 +179,4 @@ For more detailed guides on building Web3 landing pages, check out our resources
 - [Web3 Website Examples: Showcase of Innovative Web3 Landing Pages](/blog/web3-website-examples)
 - [Web3 Developer Roadmap: Building No-Code DApps with Web3 Landing Pages](/blog/web3-developer-roadmap)
 - [Web3 Website Template: Compare Top Builders for Your Landing Page](/blog/web3-website-template-comparison)
+- [Crypto Template Free Download: Best Web3 Landing Page Designs](/blog/crypto-template-free-download-web3-landing-pages)
